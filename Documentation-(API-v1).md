@@ -1,1 +1,0 @@
-The documentation for specific endpoints is versioned according to the API version it resides under.
