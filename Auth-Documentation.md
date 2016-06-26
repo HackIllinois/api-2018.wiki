@@ -4,7 +4,7 @@ Provides functionality for obtaining an authentication token.
 
 ---
 
-**GET /v1/auth** <br />
+**POST /v1/auth** <br />
 Authenticates a user and provides a signed claim. The claim will be valid for 7 days after it is issued.
 
 Headers <br />
