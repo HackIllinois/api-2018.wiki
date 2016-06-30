@@ -49,6 +49,58 @@ Errors: <br>
 
 ---
 
+**POST /v1/user/accredited** <br />
+Creates a new user with an automatically-generated password and the specified role.
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for an ADMIN or STAFF | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `email` | a valid, unregistered email address | Yes |
+| `role` | any valid role | Yes |
+
+Request
+```
+{
+	"email": "staff@example.com",
+	"role": "STAFF"
+}
+```
+
+Response
+```
+{
+  "meta": null,
+  "data": {
+	"id": 2,
+	"email": "staff@example.com",
+	"role": "STAFF",
+	"registered": null,
+	"created": "2016-06-19T00:01:00.000Z",
+	"updated": "2016-06-19T00:01:00.000Z"
+  }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| UnauthorizedError | N/A | the requester does not have permission to create the requested type of user |
+| InvalidParameterError | `email` | a with the requested email already exists |
+| InvalidParameterError | `role` | the provided role is invalid (check capitalization and spelling) |
+
+---
+
 **GET /v1/user/{:id}** <br />
 Retrieves information about a user. Requires requester to have either the `ADMIN`
 or `STAFF` permission, or be the user itself.
