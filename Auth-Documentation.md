@@ -75,3 +75,85 @@ Errors: <br>
 | InvalidHeaderError | `Authorization` | the authentication token was absent or invalid |
 
 ---
+
+**GET /v1/auth/reset**
+
+Provides a token to reset the User's password, sent via email. This token will expire in 7 days.
+
+Headers
+
+None
+
+URL Parameters
+
+| Parameters | Description                             | Required |
+|------------|-----------------------------------------|----------|
+| `email`    | User's email that they registered with. | Yes      |
+
+Response
+
+```
+{
+    "meta":null,
+    "data":{}
+}
+```
+
+Errors:
+
+| Error         | Source  | Cause                                           |
+|---------------|---------|-------------------------------------------------|
+| NotFoundError | `email` | A user with the given email could not be found. |
+
+---
+
+**POST /v1/auth/reset**
+
+Resets the user's password to the given one. This will return a new token for the user that will be valid for 7-days.
+
+Headers
+
+None
+
+URL Parameters
+
+None
+
+Request Parameters
+
+| Parameter  | Description                                                                                           | Required |
+|------------|-------------------------------------------------------------------------------------------------------|----------|
+| `token`    | The token that was sent to the user via email.                                                        | Yes      |
+| `password` | The new password the user wants to change their password to. Must be a length of 8 characters or more | Yes      |
+
+
+Request
+
+```
+{
+    "token": "0.imoolhq4hscn59kkq4cdq6srergcogb",
+    "password": "new_password123"
+}
+```
+
+Response
+
+```
+{
+    "meta": null,
+    "data":
+    {
+        "auth": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6eyJpc0Z1bGZpbGxlZCI6ZmFsc2UsImlzUmVqZWN0ZWQiOmZhbHNlfSwicm9sZSI6eyJpc0Z1bGZpbGxlZCI6ZmFsc2UsImlzUmVqZWN0ZWQiOmZhbHNlfSwiaWF0IjoxNDY5NzM3NjE5LCJleHAiOjE0NzAzNDI0MTksInN1YiI6IltvYmplY3QgUHJvbWlzZV0ifQ.Ftnw9niIg_g-ICvANEi5xaY6zr_yWs41LkrHNzGW330"
+    }
+}
+```
+
+Errors:
+
+| Error                 | Source     | Cause                                                                                                                                                             |
+|-----------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| TokenExpirationError  | `token`    | The given token has already expired. Please issue a new token. Any subsequent calls to reset the password using the same token will return NotFoundError instead. |
+| NotFoundError         | `token`    | The given token cannot be found. The user may have already reset their password, issued a new token, or the token as been deleted because it has already expired. |
+| InvalidParametererror | `password` | The given password cannot be used. The password is less than 8 characters.                                                                                        |
+
+---
