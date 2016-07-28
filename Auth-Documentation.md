@@ -154,6 +154,6 @@ Errors:
 |-----------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | TokenExpirationError  | `token`    | The given token has already expired. Please issue a new token. Any subsequent calls to reset the password using the same token will return NotFoundError instead. |
 | NotFoundError         | `token`    | The given token cannot be found. The user may have already reset their password, issued a new token, or the token as been deleted because it has already expired. |
-| InvalidParametererror | `password` | The given password cannot be used. The password is less than 8 characters.                                                                                        |
+| InvalidParameterError | `password` | The given password cannot be used. The password is less than 8 characters.                                                                                        |
 
 ---
