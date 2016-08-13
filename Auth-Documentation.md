@@ -76,37 +76,6 @@ Errors: <br>
 
 ---
 
-**GET /v1/auth/reset**
-
-Provides a token to reset the User's password, sent via email. This token will expire in 7 days.
-
-Headers
-
-None
-
-URL Parameters
-
-| Parameters | Description                             | Required |
-|------------|-----------------------------------------|----------|
-| `email`    | User's email that they registered with. | Yes      |
-
-Response
-
-```
-{
-    "meta":null,
-    "data":{}
-}
-```
-
-Errors:
-
-| Error         | Source  | Cause                                           |
-|---------------|---------|-------------------------------------------------|
-| NotFoundError | `email` | A user with the given email could not be found. |
-
----
-
 **POST /v1/auth/reset**
 
 Resets the user's password to the given one. This will return a new token for the user that will be valid for 7-days.

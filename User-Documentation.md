@@ -140,3 +140,46 @@ Errors: <br>
 | NotFoundError | N/A | the requested user does not exist |
 
 ---
+
+**POST /v1/user/reset**
+
+Provides a token to reset the User's password, sent via email. This token will expire in 7 days.
+
+Headers
+
+None
+
+URL Parameters
+
+None
+
+Request Parameters
+
+| Parameters | Description                             | Required |
+|------------|-----------------------------------------|----------|
+| `email`    | User's email that they registered with. | Yes      |
+
+Request
+
+```
+{
+    "email": "email@example.com"
+}
+```
+
+Response
+
+```
+{
+    "meta":null,
+    "data":{}
+}
+```
+
+Errors:
+
+| Error         | Source  | Cause                                           |
+|---------------|---------|-------------------------------------------------|
+| NotFoundError | `email` | A user with the given email could not be found. |
+
+---
