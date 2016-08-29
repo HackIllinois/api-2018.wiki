@@ -61,6 +61,7 @@ Headers <br />
 | `Authorization` | a valid authentication token | Yes |
 
 URL Parameters <br />
+
 | Parameter  | Description     | Required  |
 | -----| --------------------- | --------- |
 | `id` | the id of the upload to replace | Yes |
