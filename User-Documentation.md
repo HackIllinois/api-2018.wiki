@@ -4,8 +4,8 @@ Provides functionality for creating, modifying, and accessing users.
 
 ---
 
-**POST /v1/user** <br />
-Creates a new hacker.
+**POST /v1/user/attendee** <br />
+Creates a new attendee.
 
 Headers <br />
 None
@@ -18,15 +18,13 @@ Request Parameters <br />
 | Parameter        | Description           | Required  |
 | ---------------- | --------------------- | --------- |
 | `email` | a valid, unregistered email address | Yes |
-| `password` | a password of length 8 or more | Yes |
-| `confirmedPassword` | a duplicate of `password` for verification | Yes |
+| `password` | a password of length 8 to 50 characters | Yes |
 
 Request
 ```
 {
 	"email": "email@example.com",
-	"password": "password123",
-	"confirmedPassword": "password123"
+	"password": "password123"
 }
 ```
 
@@ -45,7 +43,7 @@ Errors: <br>
 | Error        | Source | Cause  |
 | ------------ | ------ | ------ |
 | InvalidParameterError | `email` | a with the requested email already exists |
-| InvalidParameterError | `confirmedPassword` | the `password` and `confirmedPassword` fields are not equal |
+| InvalidParameterError | `password` | the `password` field is outside the allowed range |
 
 ---
 
@@ -83,10 +81,12 @@ Response
   "data": {
 	"id": 2,
 	"email": "staff@example.com",
-	"role": "STAFF",
-	"registered": null,
 	"created": "2016-06-19T00:01:00.000Z",
-	"updated": "2016-06-19T00:01:00.000Z"
+	"updated": "2016-06-19T00:01:00.000Z",
+        "roles": [{
+          "role": "STAFF",
+          "active": 1
+        }]
   }
 }
 ```
@@ -124,10 +124,12 @@ Response
   "data": {
 	"id": 1,
 	"email": "email@example.com",
-	"role": "HACKER",
-	"registered": null,
 	"created": "2016-06-19T00:01:00.000Z",
-	"updated": "2016-06-19T00:01:00.000Z"
+	"updated": "2016-06-19T00:01:00.000Z",
+        "roles": [{
+          "role": "ATTENDEE",
+          "active": 1
+        }],
   }
 }
 ```
