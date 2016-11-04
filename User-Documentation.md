@@ -4,8 +4,8 @@ Provides functionality for creating, modifying, and accessing users.
 
 ---
 
-**POST /v1/user/attendee** <br />
-Creates a new attendee.
+**POST /v1/user** <br />
+Creates a new user without a role.
 
 Headers <br />
 None
