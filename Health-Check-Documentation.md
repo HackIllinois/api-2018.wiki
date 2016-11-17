@@ -1,6 +1,7 @@
 ### Purpose
 
 Provides functionality for checking which instances of the api are healthy
+
 ---
 
 **POST /v1/health** <br />
