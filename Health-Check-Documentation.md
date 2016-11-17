@@ -4,7 +4,7 @@ Provides functionality for checking which instances of the api are healthy
 
 ---
 
-**POST /v1/health** <br />
+**GET /v1/health** <br />
 Check to see if the api instance is healthy
 
 Headers <br />
