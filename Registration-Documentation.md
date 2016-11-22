@@ -101,7 +101,7 @@ Errors: <br>
 | InvalidHeaderError | `Authorization` | the authentication token was invalid or absent |
 ---
 
-**PUT /v1/registration/mentor** <br />
+**PUT /v1/registration/mentor/me** <br />
 Updates a mentor registration.
 
 Headers <br />
@@ -202,7 +202,7 @@ Errors: <br>
 
 ---
 
-**GET /v1/registration/mentor** <br />
+**GET /v1/registration/mentor/me** <br />
 Allows requester to retrieve information about their mentor registration. Requires requester to have a mentor registration.
 
 Headers <br />
