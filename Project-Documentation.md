@@ -269,10 +269,8 @@ Request Parameters <br />
 Request
 ```
 {
-	"name": "ReactJS",
-	"description": "A declarative, efficient, and flexible JavaScript library for building user interfaces", 
-    "repo": "https://github.com/facebook/react",
-    "isPublished": true
+	"project_id": 1,
+        "mentor_id": 5
 }
 ```
 
