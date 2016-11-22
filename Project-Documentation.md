@@ -97,3 +97,59 @@ Errors: <br>
 | ------------ | ------ | ------ |
 | NotFoundError | `id` | a project with the requested id does not exist |
 | UnauthorizedError | user | the requesting user is not an organizer |
+
+---
+
+**PUT /v1/project/{:id}** <br />
+Updates an existing project with new attributes
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for ORGANIZERS | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `id` | the id of the project to update | Yes |
+| `name` | a valid, unused name of length up to 100 characters | Yes |
+| `description` | a string of length up to 255 characters | Yes |
+| `repo` | a link to the project of length up to 255 characters | Yes |
+| `isPublished` | boolean denoting the state of the project | No |
+
+Request
+```
+{
+	"name": "React Native",
+	"description": "A framework for building native apps with React", 
+    "repo": "https://github.com/facebook/react-native",
+    "isPublished": true
+}
+```
+
+Response
+```
+{
+        "meta": null,
+        "data": {
+             "name": "React Native",
+             "description": "A framework for building native apps with React",
+             "repo": "https://github.com/facebook/react-native",
+             "isPublished": true,
+             "id": 1
+        }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| InvalidParameterError | `name` | a project with the requested name already exists |
+| UnauthorizedError | user | the requesting user is not an organizer |
+
