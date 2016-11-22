@@ -5,7 +5,7 @@ Provides functionality for creating, modifying, and accessing projects.
 ---
 
 **POST /v1/project** <br />
-Creates a new project without a role.
+Creates a new project
 
 Headers <br />
 
@@ -58,3 +58,42 @@ Errors: <br>
 
 ---
 
+**GET /v1/project/{:id}** <br />
+Retrieve a project by ID
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for ALL | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `id` | the id of the project to retrieve | Yes |
+
+
+Response
+```
+{
+        "meta": null,
+        "data": {
+             "id": 1,
+             "name": "ReactJS",
+             "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces",
+             "repo": "https://github.com/facebook/react",
+             "isPublished": true
+        }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| NotFoundError | `id` | a project with the requested id does not exist |
+| UnauthorizedError | user | the requesting user is not an organizer |
