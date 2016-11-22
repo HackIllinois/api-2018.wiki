@@ -42,7 +42,7 @@ Errors: <br>
 
 | Error        | Source | Cause  |
 | ------------ | ------ | ------ |
-| InvalidParameterError | `email` | a with the requested email already exists |
+| InvalidParameterError | `email` | a user with the requested email already exists |
 | InvalidParameterError | `password` | the `password` field is outside the allowed range |
 
 ---
