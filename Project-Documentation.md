@@ -8,6 +8,7 @@ Provides functionality for creating, modifying, and accessing projects.
 Creates a new project without a role.
 
 Headers <br />
+
 | Header        | Description           | Required  |
 | ------------- | --------------------- | --------- |
 | `Authorization` | a valid authentication token for ORGANIZERS | Yes |
