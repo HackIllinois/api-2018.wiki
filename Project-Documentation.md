@@ -153,3 +153,94 @@ Errors: <br>
 | InvalidParameterError | `name` | a project with the requested name already exists |
 | UnauthorizedError | user | the requesting user is not an organizer |
 
+
+---
+
+**GET /v1/project/all/{:page}?count=x&published=x** <br />
+Retrieve all projects 
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for ALL | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `page` | the page of the list of projects | Yes |
+| `count` | the number of projects by page | Yes |
+| `published` | 0 or 1 depending on the state of the projects wanted | Yes |
+
+
+Response
+```
+{
+  "meta": null,
+  "data": {
+    "projects": [
+      {
+        "id": 26,
+        "name": "Testing project 22",
+        "description": "testing new update method",
+        "repo": "hello",
+        "isPublished": 1
+      },
+      {
+        "id": 25,
+        "name": "Testing project 20",
+        "description": "testing new update method",
+        "repo": "hello",
+        "isPublished": 1
+      },
+      {
+        "id": 24,
+        "name": "Testing new Update 7",
+        "description": "testing new update method",
+        "repo": "http://github.com",
+        "isPublished": 1
+      },
+      {
+        "id": 27,
+        "name": "Testing new Update 65",
+        "description": "testing new update method",
+        "repo": "http://github.com",
+        "isPublished": 1
+      },
+      {
+        "id": 23,
+        "name": "Testing new Update 4",
+        "description": "testing new update method",
+        "repo": "http://github.com",
+        "isPublished": 1
+      },
+      {
+        "id": 19,
+        "name": "new name, new number",
+        "description": "testing new update method",
+        "repo": "new repo",
+        "isPublished": 1
+      },
+      {
+        "id": 20,
+        "name": "new name, new number",
+        "description": "testing new update method",
+        "repo": "new repo",
+        "isPublished": 1
+      }
+    ]
+  }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| InvalidParameterError | `page` | the value passed to `page` is not valid |
+| InvalidParameterError | `count` | the value passed to `count` is not valid |
+| InvalidParameterError | `published` | the value passed to `published` is not valid |
