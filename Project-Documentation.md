@@ -244,3 +244,55 @@ Errors: <br>
 | InvalidParameterError | `page` | the value passed to `page` is not valid |
 | InvalidParameterError | `count` | the value passed to `count` is not valid |
 | InvalidParameterError | `published` | the value passed to `published` is not valid |
+
+---
+
+**POST /v1/project/mentor** <br />
+Creates a new project-mentor relationship
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for ORGANIZERS | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `project_id` | a valid id of the project in question | Yes |
+| `mentor_id` | a valid id of the mentor to add to the project | Yes |
+
+Request
+```
+{
+	"name": "ReactJS",
+	"description": "A declarative, efficient, and flexible JavaScript library for building user interfaces", 
+    "repo": "https://github.com/facebook/react",
+    "isPublished": true
+}
+```
+
+Response
+```
+{
+        "meta": null,
+        "data": {
+             "name": "ReactJS",
+             "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces",
+             "repo": "https://github.com/facebook/react",
+             "isPublished": true,
+             "id": 1
+        }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| InvalidParameterError | `project_id` | a project with the requested id does not exist |
+| InvalidParameterError | `mentor_id` | a mentor with the requested id does not exist |
