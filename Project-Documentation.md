@@ -296,7 +296,7 @@ Errors: <br>
 ---
 
 **DELETE /v1/project/mentor** <br />
-Deletes a new project-mentor relationship
+Deletes a project-mentor relationship
 
 Headers <br />
 
