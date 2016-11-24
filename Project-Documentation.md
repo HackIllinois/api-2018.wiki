@@ -292,3 +292,47 @@ Errors: <br>
 | ------------ | ------ | ------ |
 | InvalidParameterError | `project_id` | a project with the requested id does not exist |
 | InvalidParameterError | `mentor_id` | a mentor with the requested id does not exist |
+
+---
+
+**DELETE /v1/project/mentor** <br />
+Deletes a new project-mentor relationship
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for ORGANIZERS | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `project_id` | a valid id of the project in question | Yes |
+| `mentor_id` | a valid id of the mentor to add to the project | Yes |
+
+Request
+```
+{
+	"project_id": 1,
+    "mentor_id": 5
+}
+```
+
+Response
+```
+{
+  "meta": null,
+  "data": {}
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| InvalidParameterError | `project_id` | a project with the requested id does not exist |
+| InvalidParameterError | `mentor_id` | a mentor with the requested id does not exist |
