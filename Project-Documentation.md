@@ -270,21 +270,19 @@ Request
 ```
 {
 	"project_id": 1,
-        "mentor_id": 5
+    "mentor_id": 5
 }
 ```
 
 Response
 ```
 {
-        "meta": null,
-        "data": {
-             "name": "ReactJS",
-             "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces",
-             "repo": "https://github.com/facebook/react",
-             "isPublished": true,
-             "id": 1
-        }
+  "meta": null,
+  "data": {
+    "id": 29,
+    "projectId": 1,
+    "mentorId": 5
+  }
 }
 ```
 
