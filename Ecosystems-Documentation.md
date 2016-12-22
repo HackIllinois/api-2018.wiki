@@ -44,7 +44,7 @@ Errors: <br>
 
 | Error        | Source | Cause  |
 | ------------ | ------ | ------ |
-| InvalidParameterError | `name` | a project with the requested name already exists |
+| InvalidParameterError | `name` | an ecosystem with the requested name already exists |
 | UnauthorizedError | user | the requesting user is not an organizer |
 
 ---
@@ -142,4 +142,5 @@ Errors: <br>
 
 | Error        | Source | Cause  |
 | ------------ | ------ | ------ |
-| InvalidParameterError | `name` | a project with the requested name already exists |
+| InvalidParameterError | `name` | an ecosystem with the requested name already exists |
+| UnauthorizedError | user | the requesting user is not an organizer |
