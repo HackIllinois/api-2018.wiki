@@ -1,6 +1,6 @@
 ### Purpose
 
-Provides functionality for creating, modifying, and accessing projects.
+Provides functionality for creating, modifying, and accessing ecosystems.
 
 ---
 
