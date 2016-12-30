@@ -101,7 +101,7 @@ Errors: <br>
 | InvalidHeaderError | `Authorization` | the authentication token was invalid or absent |
 ---
 
-**PUT /v1/registration/mentor/me** <br />
+**PUT /v1/registration/mentor** <br />
 Updates a mentor registration.
 
 Headers <br />
@@ -202,7 +202,7 @@ Errors: <br>
 
 ---
 
-**GET /v1/registration/mentor/me** <br />
+**GET /v1/registration/mentor** <br />
 Allows requester to retrieve information about their mentor registration. Requires requester to have a mentor registration.
 
 Headers <br />
@@ -428,7 +428,7 @@ Request Parameters <br />
 
 | Parameter        | Description           | Required  |
 | ---------------- | --------------------- | --------- |
-| `attendee` | a JSON object containing the Mentor Parameters below | Yes |
+| `attendee` | a JSON object containing the Attendee Parameters below | Yes |
 | `ecosystemInterests` | an array of JSON objects of length at least one and at most two, each containing the EcosystemInterest parameters below | Yes |
 | `projects` | an array of JSON objects of length at most two, each containing the Project parameters below | No |
 | `extras` | an array of JSON objects of length at most three, each containing the ExtraInfo parameters below | No |
@@ -775,7 +775,7 @@ Request Parameters <br />
 
 | Parameter        | Description           | Required  |
 | ---------------- | --------------------- | --------- |
-| `attendee` | a JSON object containing the Mentor Parameters below | Yes |
+| `attendee` | a JSON object containing the Attendee Parameters below | Yes |
 | `ecosystemInterests` | an array of JSON objects of length at least one and at most two, each containing the EcosystemInterest parameters below | Yes |
 | `projects` | an array of JSON objects of length at most two, each containing the Project parameters below | No |
 | `extras` | an array of JSON objects of length at most three, each containing the ExtraInfo parameters below | No |
@@ -973,7 +973,7 @@ Request Parameters <br />
 
 | Parameter        | Description           | Required  |
 | ---------------- | --------------------- | --------- |
-| `attendee` | a JSON object containing the Mentor Parameters below | Yes |
+| `attendee` | a JSON object containing the Attendee Parameters below | Yes |
 | `ecosystemInterests` | an array of JSON objects of length at least one and at most two, each containing the EcosystemInterest parameters below | Yes |
 | `projects` | an array of JSON objects of length at most two, each containing the Project parameters below | No |
 | `extras` | an array of JSON objects of length at most three, each containing the ExtraInfo parameters below | No |
