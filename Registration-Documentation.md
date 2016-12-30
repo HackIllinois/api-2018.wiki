@@ -690,7 +690,7 @@ URL Parameters <br />
 
 | Parameter        | Description           |
 | ---------------- | --------------------- |
-| `id` | the ID of the mentor to retrieve |
+| `id` | the ID of the attendee to retrieve |
 
 Response
 ```
@@ -964,7 +964,10 @@ Headers <br />
 | `Authorization` | a valid authentication token | Yes |
 
 URL Parameters <br />
-None
+| Parameter        | Description           |
+| ---------------- | --------------------- |
+| `id` | the ID of the attendee to update |
+
 
 Request Parameters <br />
 
