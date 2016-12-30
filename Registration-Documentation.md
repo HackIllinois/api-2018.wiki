@@ -410,3 +410,189 @@ Errors: <br>
 | UnauthorizedError | N/A | the requester does not have permission to request this user |
 | NotFoundError | `id` | an idea with the given ID does not exist |
 | NotFoundError | N/A | the requested mentor registration does not exist |
+---
+
+**POST /v1/registration/attendee** <br />
+Creates a new attendee registration.
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `attendee` | a JSON object containing the Mentor Parameters below | Yes |
+| `ecosystemInterests` | an array of JSON objects of length at least one and at most two, each containing the EcosystemInterest parameters below | Yes |
+| `projects` | an array of JSON objects of length at most two, each containing the Project parameters below | No |
+| `extras` | an array of JSON objects of length at most three, each containing the ExtraInfo parameters below | No |
+| `collaborators` | an array of JSON objects of length at most eight, each containing the RequestedCollaborator parameters below | No |
+
+Attendee Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `firstName` | the user's first name of length 255 or less | Yes |
+| `lastName` | the user's last name of length 255 or less | Yes |
+| `shirtSize` | a string of length 1 from the following options: ['S', 'M', 'L', 'XL'] | Yes |
+| `diet` | a string from the following options: ['NONE', 'VEGETARIAN', 'VEGAN', 'GLUTEN_FREE'] | Yes |
+| `age` | a number between 13 and 115 | Yes |
+| `transportation` | a string from the following options: ['NOT_NEEDED', 'BUS_REQUESTED', 'IN_STATE', 'OUT_OF_STATE', 'INTERNATIONAL'] | Yes |
+| `school` | the user's school of length 255 or less | Yes |
+| `major` | the user's major of length 255 or less | Yes |
+| `gender` | a string from the following options: ['MALE', 'FEMALE', 'NON_BINARY', 'OTHER'] | Yes |
+| `professionalInterest` | a string from the following options: ['INTERNSHIP', 'FULLTIME', 'BOTH'] | Yes |
+| `github` | the user's Github handle of length 50 or less | Yes |
+| `interests` | the user's interests of length 255 or less | Yes |
+| `isNovice` | a boolean indicating whether or not the user is a novice | Yes |
+| `isPrivate` | a boolean indicating whether or not the user's information is private | Yes |
+
+
+
+EcosystemInterest Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `ecosystemId` | the id for the ecosystem the user is interested in | Yes |
+
+
+
+Project Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `name` | the name of the project of length 100 or less | Yes |
+| `description` | the description of the project of length 255 or less | Yes |
+| `repo` | the repo for the project of length 150 or less | Yes |
+| `isSuggestion` | a boolean indicating whether or not the user intends to suggest the project or create the project | Yes |
+
+
+
+ExtraInfo Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `info` | the extra information provided by the user of length 255 or less | Yes |
+
+
+
+RequestedCollaborator Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `collaborator` | the requested collaborator's email of length 255 or less | Yes |
+
+Request
+```
+{
+	"attendee": {
+		"firstName": "John",
+		"lastName": "Doe",
+		"shirtSize": "M",
+                "diet": "NONE",
+                "age": 19,
+                "transportation": "NOT_NEEDED",
+                "school": "University of Illinois at Urbana-Champaign",
+                "major": "Computer Science",
+                "gender": "MALE",
+                "professionalInterest": "BOTH",
+                "github": "JDoe1234",
+                "interests": "CS",
+                "isNovice": true,
+                "isPrivate": false
+	},
+	"ecosystemInterests": [
+		{
+                    "ecosystemId": 1
+		}
+	],
+	"projects": [
+		{
+            		"name": "HackIllinois API (2017)",
+            		"description": "The back-end services supporting HackIllinois 2017 are stored here.",
+            		"repo": "http://www.github.com/hackillinois/api-2017",
+            		"isSuggestion": true
+		}
+	],
+	"collaborators": [
+		{
+            		"collaborator": "collaborator@hackillinois.org"
+		}
+	],
+	"extras": [
+		{
+            		"info": "Hello World!"
+		}
+	]
+}
+```
+
+Response
+```
+{
+  "meta": null,
+  "data": {
+    "id": 1,
+    "userId": 1,
+    "firstName": "John",
+    "lastName": "Doe",
+    "shirtSize": "M",
+    "diet": "NONE",
+    "age": 19,
+    "transportation": "NOT_NEEDED",
+    "school": "University of Illinois at Urbana-Champaign",
+    "major": "Computer Science",
+    "gender": "MALE",
+    "professionalInterest": "BOTH",
+    "github": "JDoe1234",
+    "interests": "CS",
+    "isNovice": true,
+    "isPrivate": false,
+    "status": null,
+    "ecosystemInterests": [
+      {
+        "ecosystemId": 1
+        "attendeeId": 1,
+        "id": 1
+      }
+    ],
+    "projects": [
+      {
+        "name": "HackIllinois API (2017)",
+        "description": "The back-end services supporting HackIllinois 2017 are stored here.",
+        "repo": "http://www.github.com/hackillinois/api-2017",
+        "isSuggestion": true
+        "attendeeId": 1,
+        "id": 1
+      }
+    ],
+    "collaborators": [
+      {
+        "collaborator": "collaborator@hackillinois.org"
+        "attendeeId": 1,
+        "id": 1
+      }
+    ],
+    "extras": [
+      {
+        "info": "Hello World!"
+        "attendeeId": 1,
+        "id": 1
+      }
+    ]
+  }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| InvalidParameterError | `User` | an Attendee for the requested user already exists |
+| InvalidHeaderError | `Authorization` | the authentication token was invalid or absent |
