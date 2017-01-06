@@ -29,6 +29,7 @@ Attendee Parameters <br />
 | `shirtSize` | a string of length 1 from the following options: ['S', 'M', 'L', 'XL'] | Yes |
 | `diet` | a string from the following options: ['NONE', 'VEGETARIAN', 'VEGAN', 'GLUTEN_FREE'] | Yes |
 | `age` | a number between 13 and 115 | Yes |
+| `graduationYear` | a number between 2017 and 2024 | Yes |
 | `transportation` | a string from the following options: ['NOT_NEEDED', 'BUS_REQUESTED', 'IN_STATE', 'OUT_OF_STATE', 'INTERNATIONAL'] | Yes |
 | `school` | the user's school of length 255 or less | Yes |
 | `major` | the user's major of length 255 or less | Yes |
@@ -39,6 +40,7 @@ Attendee Parameters <br />
 | `interests` | the user's interests of length 255 or less | Yes |
 | `isNovice` | a boolean indicating whether or not the user is a novice | Yes |
 | `isPrivate` | a boolean indicating whether or not the user's information is private | Yes |
+| `phoneNumber` | the user's phone number, formatted as a string of length 15 or less | No |
 
 
 
@@ -84,6 +86,7 @@ Request
                 "shirtSize": "M",
                 "diet": "NONE",
                 "age": 19,
+                "graduationYear": 2019,
                 "transportation": "NOT_NEEDED",
                 "school": "University of Illinois at Urbana-Champaign",
                 "major": "Computer Science",
@@ -93,7 +96,8 @@ Request
                 "linkedin": "JDoe5678",
                 "interests": "CS",
                 "isNovice": true,
-                "isPrivate": false
+                "isPrivate": false,
+                "phoneNumber": "12345678910"
 	},
 	"ecosystemInterests": [
 		{
@@ -133,6 +137,7 @@ Response
     "shirtSize": "M",
     "diet": "NONE",
     "age": 19,
+    "graduationYear": 2019,
     "transportation": "NOT_NEEDED",
     "school": "University of Illinois at Urbana-Champaign",
     "major": "Computer Science",
@@ -143,6 +148,7 @@ Response
     "interests": "CS",
     "isNovice": true,
     "isPrivate": false,
+    "phoneNumber": "12345678910",
     "status": null,
     "ecosystemInterests": [
       {
@@ -211,6 +217,7 @@ Response
     "shirtSize": "M",
     "diet": "NONE",
     "age": 19,
+    "graduationYear": 2019,
     "transportation": "NOT_NEEDED",
     "school": "University of Illinois at Urbana-Champaign",
     "major": "Computer Science",
@@ -221,6 +228,7 @@ Response
     "interests": "CS",
     "isNovice": true,
     "isPrivate": false,
+    "phoneNumber": "12345678910",
     "status": null,
     "ecosystemInterests": [
       {
@@ -303,6 +311,7 @@ Attendee Parameters <br />
 | `shirtSize` | a string of length 1 from the following options: ['S', 'M', 'L', 'XL'] | Yes |
 | `diet` | a string from the following options: ['NONE', 'VEGETARIAN', 'VEGAN', 'GLUTEN_FREE'] | Yes |
 | `age` | a number between 13 and 115 | Yes |
+| `graduationYear` | a number between 2017 and 2024 | Yes |
 | `transportation` | a string from the following options: ['NOT_NEEDED', 'BUS_REQUESTED', 'IN_STATE', 'OUT_OF_STATE', 'INTERNATIONAL'] | Yes |
 | `school` | the user's school of length 255 or less | Yes |
 | `major` | the user's major of length 255 or less | Yes |
@@ -313,6 +322,7 @@ Attendee Parameters <br />
 | `interests` | the user's interests of length 255 or less | Yes |
 | `isNovice` | a boolean indicating whether or not the user is a novice | Yes |
 | `isPrivate` | a boolean indicating whether or not the user's information is private | Yes |
+| `phoneNumber` | the user's phone number, formatted as a string of length 15 or less | No |
 
 
 EcosystemInterest Parameters <br />
@@ -358,6 +368,7 @@ Request
 		"shirtSize": "M",
                 "diet": "NONE",
                 "age": 19,
+                "graduationYear": 2019,
                 "transportation": "NOT_NEEDED",
                 "school": "University of Illinois at Urbana-Champaign",
                 "major": "Computer Science",
@@ -367,7 +378,8 @@ Request
                 "linkedin": "JDoe5678",
                 "interests": "CS",
                 "isNovice": true,
-                "isPrivate": false
+                "isPrivate": false,
+                "phoneNumber": "12345678910"
 	},
 	"ecosystemInterests": [
 		{
@@ -411,6 +423,7 @@ Response
     "shirtSize": "M",
     "diet": "NONE",
     "age": 19,
+    "graduationYear": 2019,
     "transportation": "NOT_NEEDED",
     "school": "University of Illinois at Urbana-Champaign",
     "major": "Computer Science",
@@ -421,6 +434,7 @@ Response
     "interests": "CS",
     "isNovice": true,
     "isPrivate": false,
+    "phoneNumber": "12345678910",
     "status": null,
     "ecosystemInterests": [
       {
