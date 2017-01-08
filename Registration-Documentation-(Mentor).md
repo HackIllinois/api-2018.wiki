@@ -1,6 +1,6 @@
 ### Purpose
 
-Provides functionality for creating, modifying, and accessing registrations for various roles.
+Provides functionality for creating, modifying, and accessing registrations for mentors.
 
 ---
 
