@@ -119,7 +119,7 @@ Response
   "data": {
     "id": 1,
     "attendeeId": 1, 
-    "isAttending": "YES"
+    "isAttending": "NO"
   }
 }
 ```
