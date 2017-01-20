@@ -14,12 +14,14 @@ Request Parameters <br />
 
 | Parameter        | Description           | Required  |
 | ---------------- | --------------------- | --------- |
-| `attendeeAttendance` | a string from the following options: ['YES', 'YES_TO_CREATE', 'NO'] | Yes |
+| `isAttending` | boolean | Yes |
+| `type` | type of their attendance: ['CREATE', 'CONTRIBUTE']| If isAttending is true |
 
 Request
 ```
 {
-  "attendeeAttendance": "YES"
+  "isAttending": "YES",
+  "type": "CREATE"
 }
 ```
 
@@ -29,8 +31,9 @@ Response
   "meta": null,
   "data": {
     "id": 1,
-    "attendeeId": 1,
-    "attendeeAttendance": "YES"
+    "attendeeId": 1, 
+    "isAttending": "YES",
+    "type": "CREATE"
   }
 }
 ```
@@ -61,8 +64,9 @@ Response
   "meta": null,
   "data": {
     "id": 1,
-    "attendeeId": 1,
-    "attendeeAttendance": "YES"
+    "attendeeId": 1, 
+    "isAttending": "YES",
+    "type": "CREATE"
   }
 }
 ```
@@ -98,7 +102,8 @@ Request Parameters <br />
 
 | Parameter        | Description           | Required  |
 | ---------------- | --------------------- | --------- |
-| `attendeeAttendance` | a string from the following options: ['YES', 'YES_TO_CREATE', 'NO'] | Yes |
+| `isAttending` | boolean | Yes |
+| `type` | type of their attendance: ['CREATE', 'CONTRIBUTE']| If isAttending is true |
 
 Request
 ```
@@ -113,8 +118,8 @@ Response
   "meta": null,
   "data": {
     "id": 1,
-    "attendeeId": 1,
-    "attendeeAttendance": "NO"
+    "attendeeId": 1, 
+    "isAttending": "YES"
   }
 }
 ```
