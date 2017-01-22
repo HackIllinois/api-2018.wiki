@@ -105,14 +105,6 @@ Request
                     "ecosystemId": 1
 		}
 	],
-	"projects": [
-		{
-            		"name": "HackIllinois API",
-            		"description": "API written in NodeJS + Express. Supports HackIllinois 2017",
-            		"repo": "http://www.github.com/hackillinois/api-2017",
-            		"isSuggestion": true
-		}
-	],
 	"collaborators": [
 		{
             		"collaborator": "collaborator@hackillinois.org"
@@ -156,16 +148,6 @@ Response
     "ecosystemInterests": [
       {
         "ecosystemId": 1,
-        "attendeeId": 1,
-        "id": 1
-      }
-    ],
-    "projects": [
-      {
-        "name": "HackIllinois API",
-        "description": "API written in NodeJS + Express. Supports HackIllinois 2017",
-        "repo": "http://www.github.com/hackillinois/api-2017",
-        "isSuggestion": true,
         "attendeeId": 1,
         "id": 1
       }
@@ -238,16 +220,6 @@ Response
     "ecosystemInterests": [
       {
         "ecosystemId": 1,
-        "attendeeId": 1,
-        "id": 1
-      }
-    ],
-    "projects": [
-      {
-        "name": "HackIllinois API",
-        "description": "API written in NodeJS + Express. Supports HackIllinois 2017",
-        "repo": "http://www.github.com/hackillinois/api-2017",
-        "isSuggestion": true,
         "attendeeId": 1,
         "id": 1
       }
@@ -393,15 +365,6 @@ Request
                     "id": 1
 		}
 	],
-	"projects": [
-		{
-                    "name": "HackIllinois API",
-                    "description": "API written in NodeJS + Express. Supports HackIllinois 2017.",
-                    "repo": "http://www.github.com/hackillinois/api-2017",
-                    "isSuggestion": true,
-                    "id": 1
-		}
-	],
 	"collaborators": [
 		{
                     "collaborator": "collaborator2@hackillinois.org",
@@ -446,16 +409,6 @@ Response
     "ecosystemInterests": [
       {
         "ecosystemId": 2,
-        "attendeeId": 1,
-        "id": 1
-      }
-    ],
-    "projects": [
-      {
-        "name": "HackIllinois API",
-        "description": "API written in NodeJS + Express. Supports HackIllinois 2017.",
-        "repo": "http://www.github.com/hackillinois/api-2017",
-        "isSuggestion": true,
         "attendeeId": 1,
         "id": 1
       }
