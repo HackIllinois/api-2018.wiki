@@ -16,7 +16,6 @@ Request Parameters <br />
 | ---------------- | --------------------- | --------- |
 | `attendee` | a JSON object containing the Attendee Parameters below | Yes |
 | `ecosystemInterests` | an array of JSON objects of length at least one and at most two, each containing the EcosystemInterest parameters below | Yes |
-| `projects` | an array of JSON objects of length at most two, each containing the Project parameters below | No |
 | `extras` | an array of JSON objects of length at most three, each containing the ExtraInfo parameters below | No |
 | `collaborators` | an array of JSON objects of length at most eight, each containing the RequestedCollaborator parameters below | No |
 
@@ -40,6 +39,7 @@ Attendee Parameters <br />
 | `interests` | the user's interests of length 255 or less | Yes |
 | `isNovice` | a boolean indicating whether or not the user is a novice | Yes |
 | `isPrivate` | a boolean indicating whether or not the user's information is private | Yes |
+| `hasLightningInterest` | a boolean indicating whether the user is interested in giving a short talk | No |
 | `phoneNumber` | the user's phone number, formatted as a string of length 15 or less | No |
 
 
@@ -97,6 +97,7 @@ Request
                 "interests": "CS",
                 "isNovice": true,
                 "isPrivate": false,
+                "hasLightningInterest": false,
                 "phoneNumber": "12345678910"
 	},
 	"ecosystemInterests": [
@@ -148,8 +149,10 @@ Response
     "interests": "CS",
     "isNovice": true,
     "isPrivate": false,
+    "hasLightningInterest": false,
     "phoneNumber": "12345678910",
     "status": null,
+    "resume": null,
     "ecosystemInterests": [
       {
         "ecosystemId": 1,
@@ -228,8 +231,10 @@ Response
     "interests": "CS",
     "isNovice": true,
     "isPrivate": false,
+    "hasLightningInterest": false,
     "phoneNumber": "12345678910",
     "status": null,
+    "resume": null,
     "ecosystemInterests": [
       {
         "ecosystemId": 1,
@@ -298,7 +303,6 @@ Request Parameters <br />
 | ---------------- | --------------------- | --------- |
 | `attendee` | a JSON object containing the Attendee Parameters below | Yes |
 | `ecosystemInterests` | an array of JSON objects of length at least one and at most two, each containing the EcosystemInterest parameters below | Yes |
-| `projects` | an array of JSON objects of length at most two, each containing the Project parameters below | No |
 | `extras` | an array of JSON objects of length at most three, each containing the ExtraInfo parameters below | No |
 | `collaborators` | an array of JSON objects of length at most eight, each containing the RequestedCollaborator parameters below | No |
 
@@ -322,6 +326,7 @@ Attendee Parameters <br />
 | `interests` | the user's interests of length 255 or less | Yes |
 | `isNovice` | a boolean indicating whether or not the user is a novice | Yes |
 | `isPrivate` | a boolean indicating whether or not the user's information is private | Yes |
+| `hasLightningInterest` | a boolean indicating whether the user is interested in giving a short talk | No |
 | `phoneNumber` | the user's phone number, formatted as a string of length 15 or less | No |
 
 
@@ -379,6 +384,7 @@ Request
                 "interests": "CS",
                 "isNovice": true,
                 "isPrivate": false,
+                "hasLightningInterest": false,
                 "phoneNumber": "12345678910"
 	},
 	"ecosystemInterests": [
@@ -434,6 +440,7 @@ Response
     "interests": "CS",
     "isNovice": true,
     "isPrivate": false,
+    "hasLightningInterest": false,
     "phoneNumber": "12345678910",
     "status": null,
     "ecosystemInterests": [
