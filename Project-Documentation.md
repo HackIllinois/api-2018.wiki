@@ -22,7 +22,7 @@ Request Parameters <br />
 | ---------------- | --------------------- | --------- |
 | `name` | a valid, unused name of length up to 100 characters | Yes |
 | `description` | a string of length up to 255 characters | Yes |
-| `repo` | a link to the project of length up to 255 characters | Yes |
+| `repo` | a link to the project of length up to 255 characters | No |
 | `isPublished` | boolean denoting the state of the project | No |
 
 Request
