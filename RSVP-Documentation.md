@@ -108,7 +108,7 @@ Request Parameters <br />
 Request
 ```
 {
-  "attendeeAttendance": "NO"
+  "isAttending": "NO"
 }
 ```
 
