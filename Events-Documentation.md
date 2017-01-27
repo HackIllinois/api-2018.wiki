@@ -31,6 +31,7 @@ Response
 ```
 
 Some Notes on `location_id`:
+
 | Value | Corresponding Location |
 | ----- | ---------------------- |
 | 1 | Thomas Siebel Center for Computer Science |
