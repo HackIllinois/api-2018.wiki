@@ -20,7 +20,7 @@ Request Parameters <br />
 Request
 ```
 {
-  "isAttending": "YES",
+  "isAttending": true
   "type": "CREATE"
 }
 ```
@@ -32,7 +32,7 @@ Response
   "data": {
     "id": 1,
     "attendeeId": 1, 
-    "isAttending": "YES",
+    "isAttending": true,
     "type": "CREATE"
   }
 }
@@ -65,7 +65,7 @@ Response
   "data": {
     "id": 1,
     "attendeeId": 1, 
-    "isAttending": "YES",
+    "isAttending": true,
     "type": "CREATE"
   }
 }
@@ -108,7 +108,7 @@ Request Parameters <br />
 Request
 ```
 {
-  "isAttending": "NO"
+  "isAttending": false
 }
 ```
 
@@ -119,7 +119,7 @@ Response
   "data": {
     "id": 1,
     "attendeeId": 1, 
-    "isAttending": "NO"
+    "isAttending": false
   }
 }
 ```
