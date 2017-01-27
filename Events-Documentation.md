@@ -84,3 +84,5 @@ Errors: <br>
 | ------------ | ------ | ------ |
 | InvalidHeaderError | `Authorization` | the authentication token was absent or invalid |
 | InvalidParameterError | `Request Parameter(s)` | the request parameter did not contain all fields |
+
+---
