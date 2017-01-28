@@ -49,7 +49,7 @@ Errors: <br>
 
 ---
 
-**GET /v1/ecosystems/all <br />
+**GET /v1/ecosystems/all** <br />
 Retrieves all ecosystems in the database
 
 Headers <br />
