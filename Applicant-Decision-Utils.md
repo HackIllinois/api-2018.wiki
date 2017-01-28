@@ -4,7 +4,7 @@ Provides utilities for applicant decisions
 
 
 **GET /v1/registration/attendee/all?category=x&ascending=x&page=x&count=x** <br />
-Retrieve all projects 
+Retrieve all attendees 
 
 Headers <br />
 
@@ -100,6 +100,7 @@ Errors: <br>
 | ------------ | ------ | ------ |
 | InvalidParameterError | `page` | the value passed to `page` is not valid |
 | InvalidParameterError | `count` | the value passed to `count` is not valid |
-| InvalidParameterError | `published` | the value passed to `published` is not valid |
+| InvalidParameterError | `category` | the value passed to `category` is not valid |
+| InvalidParameterError | `ascending` | the value passed to `ascending` is not valid |
 
 ---
