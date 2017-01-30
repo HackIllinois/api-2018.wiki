@@ -78,3 +78,9 @@ Response
     }
 }
 ```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| InvalidHeaderError | `Authorization` | the authentication token was invalid or absent |
