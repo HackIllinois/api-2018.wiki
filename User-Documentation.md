@@ -185,3 +185,43 @@ Errors:
 | NotFoundError | `email` | A user with the given email could not be found. |
 
 ---
+
+**DELETE/v1/** <br />
+Deletes a user by email, if they have no role
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for a Superuser | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `email` | a valid, unregistered email address | Yes |
+
+Request
+```
+{
+	"email": "email@example.com"
+}
+```
+
+Response
+```
+200 OK
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| UnauthorizedError | N/A | the requester does not have permission to request this user |
+| NotFoundError| `email` | a user with the requested email does not exist |
+| InvalidParameterError | `UserRole` | the requested `User` has roles and cannot be deleted |
+
+---
