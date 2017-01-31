@@ -143,6 +143,48 @@ Errors: <br>
 
 ---
 
+**GET /v1/user/email/{:email}** <br />
+Retrieves information about a user. Requires requester to have either the `ADMIN`
+or `STAFF` permission.
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token | Yes |
+
+URL Parameters <br />
+
+| Parameter        | Description           |
+| ---------------- | --------------------- |
+| `email` | the email of the user to retrieve |
+
+Response
+```
+{
+  "meta": null,
+  "data": {
+	"id": 1,
+	"email": "email@example.com",
+	"created": "2016-06-19T00:01:00.000Z",
+	"updated": "2016-06-19T00:01:00.000Z",
+        "roles": [{
+          "role": "ATTENDEE",
+          "active": 1
+        }],
+  }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| UnauthorizedError | N/A | the requester does not have permission to request this user |
+| NotFoundError | N/A | the requested user does not exist |
+
+---
+
 **POST /v1/user/reset**
 
 Provides a token to reset the User's password, sent via email. This token will expire in 7 days.
