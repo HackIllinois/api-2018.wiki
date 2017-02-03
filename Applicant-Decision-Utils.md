@@ -345,7 +345,7 @@ Request
 	"wave": 3,
 	"status": "ACCEPTED",
         "acceptedEcosystemId": 2,
-	"acceptanceType": "contribute"
+	"acceptanceType": "CONTRIBUTE"
 }
 ```
 
@@ -380,7 +380,7 @@ Response
     "wave": 3,
     "status": "ACCEPTED",
     "acceptedEcosystemId": "2",
-    "acceptanceType": "contribute",
+    "acceptanceType": "CONTRIBUTE",
     "ecosystemInterests": [
       {
         "ecosystemId": 1,
