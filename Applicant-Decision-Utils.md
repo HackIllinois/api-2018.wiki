@@ -338,69 +338,78 @@ Request Parameters <br />
 | `acceptanceType` | create or contribute based on their decision | No |
 
 
+Request
+```
+{
+	"priority": 5,
+	"wave": 3,
+	"status": "ACCEPTED",
+        "acceptedEcosystemId": 2,
+	"acceptanceType": "contribute"
+}
+```
+
 Response
 ```
 {
   "meta": null,
   "data": {
-    "attendees": [
+    "id": 1,
+    "userId": 1,
+    "firstName": "John",
+    "lastName": "Doe",
+    "shirtSize": "M",
+    "diet": "NONE",
+    "age": 19,
+    "graduationYear": 2019,
+    "transportation": "NOT_NEEDED",
+    "school": "University of Illinois at Urbana-Champaign",
+    "major": "Computer Science",
+    "gender": "MALE",
+    "professionalInterest": "BOTH",
+    "github": "JDoe1234",
+    "linkedin": "JDoe5678",
+    "interests": "CS",
+    "isNovice": true,
+    "isPrivate": false,
+    "hasLightningInterest": false,
+    "phoneNumber": "12345678910",
+    "status": null,
+    "resume": null,
+    "priority": 5,
+    "wave": 3,
+    "status": "ACCEPTED",
+    "acceptedEcosystemId": "2",
+    "acceptanceType": "contribute",
+    "ecosystemInterests": [
       {
-        "id": 3,
-        "userId": 2,
-        "firstName": "Aaron",
-        "lastName": "Rodgers",
-        "shirtSize": "M",
-        "diet": "NONE",
-        "age": 33,
-        "graduationYear": 2005,
-        "transportation": "NOT_NEEDED",
-        "school": "UCB",
-        "major": "CS",
-        "gender": "MALE",
-        "professionalInterest": "INTERNSHIP",
-        "github": "aaronRodgers",
-        "linkedin": "aaronRodgers",
-        "interests": "Deep Learning",
-        "status": "ACCEPTED",
-        "isNovice": 0,
-        "isPrivate": 1,
-        "hasLightningInterest": 0,
-        "phoneNumber": null,
-        "priority": 5,
-        "wave": 4,
-        "reviewer": "Michael McCarthy",
-        "reviewTime": 1000,
-        "acceptedEcosystemId": null,
-        "acceptanceType": "create"
-      },
+        "ecosystemId": 1,
+        "attendeeId": 1,
+        "id": 1
+      }
+    ],
+    "projects": [
       {
-        "id": 2,
-        "userId": 1,
-        "firstName": "Jay",
-        "lastName": "Cutler",
-        "shirtSize": "M",
-        "diet": "NONE",
-        "age": 33,
-        "graduationYear": 2005,
-        "transportation": "NOT_NEEDED",
-        "school": "Vanderbilt",
-        "major": "CS",
-        "gender": "MALE",
-        "professionalInterest": "FULLTIME",
-        "github": "jokeCutler",
-        "linkedin": "jokeCutler",
-        "interests": "Deep Learning",
-        "status": "REJECTED",
-        "isNovice": 0,
-        "isPrivate": 1,
-        "hasLightningInterest": 0,
-        "phoneNumber": null,
-        "priority": 5,
-        "wave": 4,
-        "reviewer": "John Fox",
-        "reviewTime": 1000,
-        "acceptedEcosystemId": null,
-        "acceptanceType": "create"
+        "name": "HackIllinois API",
+        "description": "API written in NodeJS + Express. Supports HackIllinois 2017",
+        "repo": "http://www.github.com/hackillinois/api-2017",
+        "isSuggestion": true,
+        "attendeeId": 1,
+        "id": 1
+      }
+    ],
+    "collaborators": [
+      {
+        "collaborator": "collaborator@hackillinois.org",
+        "attendeeId": 1,
+        "id": 1
+      }
+    ],
+    "extras": [
+      {
+        "info": "One of the projects I'm really proud of is my HelloWorld Machine. It says 'Hello World' in ten different languages!",
+        "attendeeId": 1,
+        "id": 1
       }
     ]
   }
@@ -411,10 +420,6 @@ Errors: <br>
 
 | Error        | Source | Cause  |
 | ------------ | ------ | ------ |
-| InvalidParameterError | `page` | the value passed to `page` is not valid |
-| InvalidParameterError | `count` | the value passed to `count` is not valid |
-| InvalidParameterError | `category` | the value passed to `category` is not valid |
-| InvalidParameterError | `ascending` | the value passed to `ascending` is not valid |
-| InvalidParameterError | `query` | the value passed to `query` is not valid |
+| InvalidParameterError | `body` | if any of the body params passed in are invalid |
 
 ---
