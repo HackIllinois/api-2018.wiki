@@ -313,3 +313,108 @@ Errors: <br>
 | InvalidParameterError | `query` | the value passed to `query` is not valid |
 
 ---
+
+**PUT /v1/registration/attendee/decision/:id <br />
+Applies a decision to an attendess
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for ORGANIZER | Yes |
+
+URL Parameters <br />
+None
+
+Request Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ---------------- | --------------------- | --------- |
+| `id` | the id of the attendee to apply a decision to | Yes |
+| `priority` | the priority of the attendee | Yes |
+| `wave` | the acceptance wave of the attendee | Yes |
+| `status` | the status applied to the attendee | Yes |
+| `acceptedEcosystemId` | the ecosystem the attendee is accepted in | No |
+| `acceptanceType` | create or contribute based on their decision | No |
+
+
+Response
+```
+{
+  "meta": null,
+  "data": {
+    "attendees": [
+      {
+        "id": 3,
+        "userId": 2,
+        "firstName": "Aaron",
+        "lastName": "Rodgers",
+        "shirtSize": "M",
+        "diet": "NONE",
+        "age": 33,
+        "graduationYear": 2005,
+        "transportation": "NOT_NEEDED",
+        "school": "UCB",
+        "major": "CS",
+        "gender": "MALE",
+        "professionalInterest": "INTERNSHIP",
+        "github": "aaronRodgers",
+        "linkedin": "aaronRodgers",
+        "interests": "Deep Learning",
+        "status": "ACCEPTED",
+        "isNovice": 0,
+        "isPrivate": 1,
+        "hasLightningInterest": 0,
+        "phoneNumber": null,
+        "priority": 5,
+        "wave": 4,
+        "reviewer": "Michael McCarthy",
+        "reviewTime": 1000,
+        "acceptedEcosystemId": null,
+        "acceptanceType": "create"
+      },
+      {
+        "id": 2,
+        "userId": 1,
+        "firstName": "Jay",
+        "lastName": "Cutler",
+        "shirtSize": "M",
+        "diet": "NONE",
+        "age": 33,
+        "graduationYear": 2005,
+        "transportation": "NOT_NEEDED",
+        "school": "Vanderbilt",
+        "major": "CS",
+        "gender": "MALE",
+        "professionalInterest": "FULLTIME",
+        "github": "jokeCutler",
+        "linkedin": "jokeCutler",
+        "interests": "Deep Learning",
+        "status": "REJECTED",
+        "isNovice": 0,
+        "isPrivate": 1,
+        "hasLightningInterest": 0,
+        "phoneNumber": null,
+        "priority": 5,
+        "wave": 4,
+        "reviewer": "John Fox",
+        "reviewTime": 1000,
+        "acceptedEcosystemId": null,
+        "acceptanceType": "create"
+      }
+    ]
+  }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| InvalidParameterError | `page` | the value passed to `page` is not valid |
+| InvalidParameterError | `count` | the value passed to `count` is not valid |
+| InvalidParameterError | `category` | the value passed to `category` is not valid |
+| InvalidParameterError | `ascending` | the value passed to `ascending` is not valid |
+| InvalidParameterError | `query` | the value passed to `query` is not valid |
+
+---
