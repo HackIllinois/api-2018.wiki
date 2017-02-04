@@ -132,6 +132,3 @@ Errors: <br>
 | InvalidHeaderError | `Authorization` | the authentication token was invalid or absent |
 
 ---
-
-**PUT /v1/rsvp/{:id}** <br />
-Updates an attendee rsvp. Requires requester to have either the ADMIN or STAFF permission. Identical to `PUT /v1/rsvp/`.
