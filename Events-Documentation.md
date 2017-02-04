@@ -22,9 +22,11 @@ Response
 		"time": 1485488574,
 		"last_updated": 1485488574,
 		"location_id": 1,
+		"location_name": 
 		"longitude": 40.113926,
 		"latitude": -88.224916,
 		"name": "Breakfast",
+		"qr_code": 1,
 		"description": "Pancakes served for breakfast!"
 	}
 }
@@ -34,10 +36,12 @@ Some Notes on `location_id`:
 
 | Value | Corresponding Location |
 | ----- | ---------------------- |
-| 1 | Thomas Siebel Center for Computer Science |
-| 2 | Electrical and Computer Engineering Building |
-| 3 | Illini Union |
-| 4 | Custom -- refer to longitude and latitude |
+| 1     | Thomas Siebel Center for Computer Science |
+| 2     | Electrical and Computer Engineering Building |
+| 3     | Illini Union            |
+| 4     | Custom -- refer to longitude and latitude, and use the `location_name` parameter instead |
+
+Non-zero `qr_code` determines whether if we need a QR code for the event or not
 
 ---
 
@@ -58,9 +62,11 @@ Request
 		"id" : 1,
 		"time": 1485488574,
 		"location_id": 2,
+		"location_name": "This will not get displayed"
 		"longitude": 40.113926,
 		"latitude": -88.224916,
 		"name": "Brunch",
+		"qr_code": 1,
 		"description": "Sorry our breakfast came late! We will now serve cereal and pancakes!"
 	}
 }
