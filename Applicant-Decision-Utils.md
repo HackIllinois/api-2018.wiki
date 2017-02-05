@@ -209,7 +209,7 @@ Errors: <br>
 
 ---
 
-**GET /v1/registration/attendee/filter?category=x&ascending=x&page=x&count=x&query=x** <br />
+**GET /v1/registration/attendee/filter?category=x&ascending=x&page=x&count=x&query=x&filterCategory=x&filterVal=x** <br />
 Filters out attendees
 
 Headers <br />
@@ -314,7 +314,7 @@ Errors: <br>
 
 ---
 
-**PUT /v1/registration/attendee/decision/:id <br />
+**PUT /v1/registration/attendee/decision/:id ** <br />
 Applies a decision to an attendess
 
 Headers <br />
