@@ -314,7 +314,7 @@ Errors: <br>
 
 ---
 
-**PUT /v1/registration/attendee/decision/:id ** <br />
+**PUT /v1/registration/attendee/decision/:id** <br />
 Applies a decision to an attendess
 
 Headers <br />
