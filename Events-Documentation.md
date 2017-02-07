@@ -117,10 +117,20 @@ Request
 ```
 {
 	"data": {
-		"id": 1,
-		"name": "Thomas Siebel Center for Computer Science",
-		"longitude": 40.113926,
-		"latitude": -88.224916
+		[
+			{
+				"id": 1,
+				"name": "Thomas Siebel Center for Computer Science",
+				"longitude": 40.113926,
+				"latitude": -88.224916
+			},
+			{
+				"id": 2,
+				"name": "Illini Union",
+				"longitude": 40.113926,
+				"latitude": -88.224916
+			}
+		]
 	}
 }
 ```
