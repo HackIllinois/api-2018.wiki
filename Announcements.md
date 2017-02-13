@@ -57,6 +57,7 @@ Headers <br />
 None
 
 URL Parameters <br />
+
 | Parameter        | Description           | Required  |
 | ---------------- | --------------------- | --------- |
 | `before` | ISO string representing a UTC date | No |
