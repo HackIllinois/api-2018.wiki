@@ -96,7 +96,7 @@ Errors: <br>
 
 ---
 
-** PUT /v1/announcement/:id ** <br />
+**PUT /v1/announcement/:id** <br />
 Updates an existing announcement. This endpoint is identical to POST `/v1/announcement` except for the `:id` parameter, which must be the ID of an existing announcement. 
 
 Errors: <br>
@@ -108,7 +108,7 @@ Errors: <br>
 
 ---
 
-** DELETE /v1/announcement/:id ** <br />
+**DELETE /v1/announcement/:id** <br />
 Deletes an existing announcement. 
 
 Headers <br />
