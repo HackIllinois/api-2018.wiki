@@ -1,4 +1,4 @@
-**POST /v1/rsvp/** <br />
+**POST /v1/rsvp/attendee** <br />
 Creates a new rsvp.
 
 Headers <br />
@@ -46,7 +46,7 @@ Errors: <br>
 | InvalidHeaderError | `Authorization` | the authentication token was invalid or absent |
 ---
 
-**GET /v1/rsvp/** <br />
+**GET /v1/rsvp/attendee** <br />
 Allows requester to retrieve their rsvp. Requires requester to have already rsvp'ed.
 
 Headers <br />
@@ -80,13 +80,13 @@ Errors: <br>
 
 ---
 
-**GET /v1/rsvp/{:id}** <br />
+**GET /v1/rsvp/attendee/{:id}** <br />
 Retrieves information about a rsvp. Requires requester to have either the `ADMIN`
 or `STAFF` permission. Identical to `GET /v1/rsvp/`.
 
 ---
 
-**PUT /v1/rsvp/** <br />
+**PUT /v1/rsvp/attendee** <br />
 Updates an attendee rsvp.
 
 Headers <br />
