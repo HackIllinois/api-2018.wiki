@@ -75,6 +75,9 @@ Response
       "Computer Science": 67,
       "Computer Engineering": 23,
       "Electrical Engineering": 10
+    },
+    "trackedEvents": {
+      "First Snack": 80
     }
 }
 ```
