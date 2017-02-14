@@ -55,7 +55,10 @@ Errors: <br>
 Allows a volunteer to register an attendee as a participant in an event
 
 Headers <br />
-None
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token for a Volunteer| Yes |
 
 URL Parameters <br />
 
@@ -75,6 +78,7 @@ Errors: <br>
 
 | Error        | Source | Cause  |
 | ------------ | ------ | ------ |
+| | N/A | the given authorization token was invalid |
 | InvalidTrackingStateError | eventTracking | no event is currently being tracked |
 | InvalidParameterError| id | this user has already partaken in the currently tracked event |
 
