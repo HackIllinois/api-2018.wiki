@@ -66,6 +66,20 @@ Request Parameters <br />
 | `email` | a valid, unregistered email address | Yes |
 | `role` | any valid role | Yes |
 
+Role Values <br />
+
+| ROLE | Who are part of the role | 
+| ---------------- | --------------------- | 
+| `ALL` | `ADMIN, STAFF, SPONSOR, MENTOR, VOLUNTEER, ATTENDEE`|
+| `SUPERUSER ` | `ADMIN` |
+| `ORGANIZERS ` | `ADMIN, STAFF` |
+| `HOSTS` | `ADMIN, STAFF, VOLUNTEER` |
+| `NON_PROFESSIONALS` | `ADMIN, STAFF, VOLUNTEER, ATTENDEE` |
+| `PROFESSIONALS` | `SPONSOR, MENTOR` |
+| `ORGANIZERS ` | `ADMIN, STAFF` |
+
+Note that you can give a new accredited user any role within the ALL role as well
+
 Request
 ```
 {
