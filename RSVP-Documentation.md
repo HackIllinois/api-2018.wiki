@@ -82,7 +82,7 @@ Errors: <br>
 
 **GET /v1/rsvp/attendee/{:id}** <br />
 Retrieves information about a rsvp. Requires requester to have either the `ADMIN`
-or `STAFF` permission. Identical to `GET /v1/rsvp/`.
+or `STAFF` permission. Identical to `GET /v1/rsvp/attendee`.
 
 ---
 
