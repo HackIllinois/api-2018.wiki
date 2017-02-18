@@ -285,6 +285,44 @@ or `STAFF` permission. Identical to `GET /v1/registration/attendee`.
 
 ---
 
+**GET /v1/registration/attendee/byuser{:id}** <br />
+Retrieves information about an attendee. Requires requester to have a `host` role.
+
+Headers <br />
+
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token | Yes |
+
+
+URL Parameters <br />
+
+| Parameter        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `id` | the id of the user whose attendee information the volunteer wants | Yes |
+
+Response
+```
+{
+  "meta": null,
+  "data": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "shirtSize": "M",
+    "diet": "NONE"
+  }
+}
+```
+
+Errors: <br>
+
+| Error        | Source | Cause  |
+| ------------ | ------ | ------ |
+| InvalidHeaderError | `Authorization` | the authentication token was invalid or absent |
+| NotFoundError | N/A | an attendee registration doesn't exist for the user |
+
+---
+
 **PUT /v1/registration/attendee** <br />
 Updates an attendee registration.
 
