@@ -285,7 +285,7 @@ or `STAFF` permission. Identical to `GET /v1/registration/attendee`.
 
 ---
 
-**GET /v1/registration/attendee/byuser{:id}** <br />
+**GET /v1/registration/attendee/user{:id}** <br />
 Retrieves information about an attendee. Requires requester to have a `host` role.
 
 Headers <br />
