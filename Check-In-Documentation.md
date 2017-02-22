@@ -31,7 +31,13 @@ Response <br />
       "location": "ECEB",
       "swag": true,
     },
-    "credentials": null
+    "credentials": {
+      "id": 4,
+      "userId": 4,
+      "account": "username1",
+      "password": "password1",
+      "assigned": 1
+    }
   }
 }
 ```
