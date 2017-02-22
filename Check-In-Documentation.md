@@ -16,6 +16,7 @@ Request Parameters <br />
 | ---------------- | --------------------- | --------- |
 | `swag` | boolean whether user has received swag | Yes |
 | `location` | string of check in location (`ECEB`, `SIEBEL`, or `DCL`) | Yes |
+| `credentialsRequested` | boolean whether user requests account credentials | Yes |
 
 
 Response <br />
@@ -23,11 +24,14 @@ Response <br />
 {
   "meta": null,
   "data": {
-    "id": 10,
-    "userId": 4,
-    "time": "2017-02-13T08:48:19.000Z",
-    "location": "ECEB",
-    "swag": true
+    "checkin": {
+      "id": 10,
+      "userId": 4,
+      "time": "2017-02-13T08:48:19.000Z",
+      "location": "ECEB",
+      "swag": true
+    },
+    "credentials": {}
   }
 }
 ```
