@@ -29,9 +29,9 @@ Response <br />
       "userId": 4,
       "time": "2017-02-13T08:48:19.000Z",
       "location": "ECEB",
-      "swag": true
+      "swag": true,
     },
-    "credentials": {}
+    "credentials": null
   }
 }
 ```
@@ -42,6 +42,7 @@ Errors <br />
 | UnauthorizedError | `Authorization` | An invalid ORGANIZER authorization token was provided |
 | InvalidParameterError | `id` | A checkin already exists for user `id` |
 | NotFoundError | `id` | User `id` cannot be found |
+| UnprocessableRequestError | `credentialsRequested` | No more unassigned credentials can be found |
 
 ---
 
@@ -71,11 +72,14 @@ Response <br />
 {
   "meta": null,
   "data": {
-    "id": 10,
-    "userId": 4,
-    "time": "2017-02-13T08:48:19.000Z",
-    "location": "ECEB",
-    "swag": true
+    "checkin": {
+      "id": 10,
+      "userId": 4,
+      "time": "2017-02-13T08:48:19.000Z",
+      "location": "ECEB",
+      "swag": true,
+    },
+    "credentials": null
   }
 }
 ```
@@ -106,11 +110,14 @@ Response <br />
 {
   "meta": null,
   "data": {
-    "id": 10,
-    "userId": 4,
-    "time": "2017-02-13T08:48:19.000Z",
-    "location": "ECEB",
-    "swag": true
+    "checkin": {
+      "id": 10,
+      "userId": 4,
+      "time": "2017-02-13T08:48:19.000Z",
+      "location": "ECEB",
+      "swag": true,
+    },
+    "credentials": null
   }
 }
 ```
@@ -141,11 +148,14 @@ Response <br />
 {
   "meta": null,
   "data": {
-    "id": 10,
-    "userId": 4,
-    "time": "2017-02-13T08:48:19.000Z",
-    "location": "ECEB",
-    "swag": true
+    "checkin": {
+      "id": 10,
+      "userId": 4,
+      "time": "2017-02-13T08:48:19.000Z",
+      "location": "ECEB",
+      "swag": true,
+    },
+    "credentials": null
   }
 }
 ```
