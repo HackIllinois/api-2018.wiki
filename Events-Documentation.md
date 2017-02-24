@@ -73,6 +73,7 @@ Response:
 Some notes:
 
 Small note about `tag`:
+
 | Tag Name | About |
 | -------- | ----- |
 | SCHEDULE | Schedule related. Does not include hackathon starting, hacking starting, hacking ending, and hackathon ending. |
