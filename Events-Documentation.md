@@ -18,16 +18,6 @@ Response
 
 ```
 
-Small note about `tag`:
-| Tag Name | About |
-| -------- | ----- |
-| SCHEDULE | Schedule related. Does not include hackathon starting, hacking starting, hacking ending, and hackathon ending. |
-| HACKATHON | Hackathon related. Only includes hackathon starting, hacking starting, hacking ending, and hackathon ending, in no particular order. |
-
-Non-zero `qr_code` determines whether if we need a QR code for the event or not
-
-`last_updated` will be based off of the server time.
-
 ---
 
 **GET /v1/eventsapi/location** <br />
@@ -35,7 +25,9 @@ Returns all currently stored location objects.
 
 Headers <br />
 
-None
+| Header        | Description           | Required  |
+| ------------- | --------------------- | --------- |
+| `Authorization` | a valid authentication token from a ORGANIZER | Yes |
 
 URL Parameter <br />
 None
@@ -44,10 +36,6 @@ Response
 ```
 
 ```
-
-Some notes:
-
-`last_updated` will be based off of the current server time.
 
 ---
 
@@ -72,16 +60,7 @@ Response:
 
 Some notes:
 
-Small note about `tag`:
-
-| Tag Name | About |
-| -------- | ----- |
-| SCHEDULE | Schedule related. Does not include hackathon starting, hacking starting, hacking ending, and hackathon ending. |
-| HACKATHON | Hackathon related. Only includes hackathon starting, hacking starting, hacking ending, and hackathon ending, in no particular order. |
-
-Non-zero `qr_code` determines whether if we need a QR code for the event or not
-
-`last_updated` will be based off of the server time.
+Tag can either be `HACKATHON` or `SCHEDULE` for `ANNOUNCEMENT` view the `Announcement` documentation
 
 Errors: <br />
 
