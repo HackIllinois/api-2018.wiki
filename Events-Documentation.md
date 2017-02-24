@@ -77,7 +77,7 @@ Headers <br />
 
 | Header        | Description           | Required  |
 | ------------- | --------------------- | --------- |
-| `Authorization` | a valid authentication token from a SUPERUSER | Yes |
+| `Authorization` | a valid authentication token from an ORGANIZER| Yes |
 
 Request
 ```
